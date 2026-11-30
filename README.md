@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello World! 👋 I'm Ali Dalvand
 
-<!--
-**alidalvand/alidalvand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Civil Engineer | PhD Student in Water Resources Management & Engineering**
 
-Here are some ideas to get you started:
+Interested in the intersection of engineering, technology, and research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Working on
+- Water & Wastewater Infrastructure
+- Engineering Tools & Calculations
+- GIS and Web-based Applications
+
+### 🌱 Exploring
+- Water Resources Management
+- JavaScript & Web Development
+- GIS & Engineering Automation
+
+### 💬 Ask me about
+Civil Engineering · Water Resources · GIS · Engineering Applications
+
+### ⚡ Beyond Engineering
+Passionate about technology, problem-solving, and building practical things.
+
+📍 Iran
